@@ -104,10 +104,7 @@ export const SocketProvider = ({ children }: { children: React.ReactNode }) => {
   }, [gameState.soundEnabled]);
 
   useEffect(() => {
-    // Determine dynamic socket port (3001 is where our server runs)
-    const protocol = window.location.protocol;
-    const hostname = window.location.hostname;
-    const socketUrl = `${protocol}//${hostname}:3001`;
+    const socketUrl = process.env.NEXT_PUBLIC_SOCKET_URL || `${window.location.protocol}//${window.location.hostname}:3001`;
 
     console.log(`Connecting to Socket server at: ${socketUrl}`);
     const newSocket = io(socketUrl, {
