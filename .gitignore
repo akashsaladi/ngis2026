@@ -1,0 +1,17 @@
+# Dependencies
+ngis-buzzer-arena/node_modules/
+
+# Next.js build output
+ngis-buzzer-arena/.next/
+ngis-buzzer-arena/out/
+ngis-buzzer-arena/build/
+
+# Local env files
+.env*.local
+
+# System/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
